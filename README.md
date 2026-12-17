@@ -1,0 +1,51 @@
+# AI Garden Designer
+
+> **EN:** Plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care schedule | **VI:** Thiết kế ban công và sân vườn theo hướng nắng, khí hậu, bố cục cây trồng và lịch chăm sóc
+> **Target Users / Đối tượng:** Homeowners, Urban Gardeners / Chủ nhà, Người trồng cây ban công | **Group:** Global Bilingual | **Categories:** `Lifestyle, Design`
+
+Plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care schedule. Thiết kế ban công và sân vườn theo hướng nắng, khí hậu, bố cục cây trồng và lịch chăm sóc.
+
+---
+
+## When to Use / Khi nào sử dụng
+
+- **Thiết kế mới ban công hoặc sân vườn (New Balcony & Yard Layout):** Khi người dùng muốn bố trí cây xanh cho ban công chung cư, sân thượng, khoảng sân nhỏ hoặc góc giếng trời.
+- **Chọn cây theo hướng nắng & khí hậu (Sun & Climate Plant Selection):** Khi cần danh sách cây chịu nắng gắt hướng Tây, cây ưa bóng râm hoặc cây phù hợp khí hậu nhiệt đới gió mùa / ôn đới.
+- **Lập lịch chăm sóc & tưới tiêu (Care & Maintenance Calendar):** Khi người dùng hay quên tưới, cây hay bị úng/cháy lá hoặc cần lịch bón phân theo mùa.
+- **Kiểm tra an toàn thú cưng & trẻ nhỏ (Pet-Safe & Family Check):** Khi nhà có chó, mèo hoặc trẻ nhỏ và cần loại bỏ các loài cây có độc tính.
+- **Không áp dụng khi (Out of Scope):** Không thay thế kỹ sư kết cấu chịu lực cho công trình vườn trên mái quy mô lớn hoặc chẩn đoán sâu bệnh nông nghiệp chuyên sâu.
+
+## Workflow / Quy trình thực hiện
+
+1. **Phân tích bản đồ ánh sáng & vi khí hậu (Sun-Exposure & Microclimate Mapping):**
+2. **Hoạch định bố cục phân tầng & chiều dọc (Vertical & Tier Planting Layout):**
+3. **Phối hợp loài cây & Giá thể trồng (Climate-Matched Plant Pairings & Soil):**
+4. **Thiết lập lịch tưới nước & bón phân (Watering & Fertilizer Calendar):**
+
+## Inside This Skill / Tài liệu bên trong
+
+- [skills/ai-garden-designer/SKILL.md](./skills/ai-garden-designer/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-garden-designer/references/templates.md](./skills/ai-garden-designer/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+
+---
+
+## Installation / Cài đặt
+
+```bash
+git clone https://github.com/vbc-official/ai-garden-designer.git
+```
+
+### Antigravity (Plugin)
+Copy `ai-garden-designer/` into your plugins directory / Chép thư mục `ai-garden-designer/` vào:
+- **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-garden-designer\`
+- **macOS / Linux:** `~/.gemini/config/plugins/ai-garden-designer/`
+
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-garden-designer/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+
+---
+
+## License / Giấy phép
+
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
