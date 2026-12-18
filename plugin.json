@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-garden-designer",
   "homepage": "https://github.com/vbc-official",
-  "description": "Plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care schedule. Thiết kế ban công và sân vườn theo hướng nắng, khí hậu, bố cục cây trồng và lịch chăm sóc. Target: Homeowners, Urban Gardeners / Chủ nhà, Người trồng cây ban công.",
+  "description": "Plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care | Thiết kế ban công và sân vườn theo hướng nắng, khí hậu, bố cục cây trồng và lịch chăm sóc",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Thiết kế mới ban công hoặc sân vườn (New Balcony & Yard Layout): Khi người dùng muốn bố trí cây xanh cho ban công chung cư, sân thượng, khoảng sân nhỏ hoặc góc giếng trời",

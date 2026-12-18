@@ -55,6 +55,14 @@ Copy `skills/ai-garden-designer/` into `~/.gemini/config/skills/`, `~/.claude/sk
 - *"Chọn cây theo hướng nắng & khí hậu (Sun & Climate Plant Selection): Khi cần danh sách cây chịu nắng gắt hướng Tây, cây ưa bóng râm hoặc cây phù hợp khí hậu nhiệt đới gió mùa / ôn đới"*
 - *"Lập lịch chăm sóc & tưới tiêu (Care & Maintenance Calendar): Khi người dùng hay quên tưới, cây hay bị úng/cháy lá hoặc cần lịch bón phân theo mùa"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care schedule
+- **Target Audience:** Homeowners, Urban Gardeners
+- **Operating Manual:** See [skills/ai-garden-designer/SKILL.md](./skills/ai-garden-designer/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-garden-designer to plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care schedule."*
+
 ---
 
 ## License / Giấy phép

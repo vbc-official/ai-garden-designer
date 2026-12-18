@@ -1,7 +1,7 @@
 ---
 name: ai-garden-designer
 description: >-
-  Use when applying AI Garden Designer: Plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care schedule. | Thiết kế ban công và sân vườn theo hướng nắng, khí hậu, bố cục cây trồng và lịch chăm sóc.
+  Use when you need to plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care schedule | Kích hoạt khi cần thiết kế ban công và sân vườn theo hướng nắng, khí hậu, bố cục cây trồng và lịch chăm sóc.
 ---
 
 # AI Garden Designer
